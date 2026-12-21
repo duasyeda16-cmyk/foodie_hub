@@ -2,12 +2,11 @@
 <html>
 <head>
 <title>Foodie Hub - Menu</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
+ <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> 
 <h1> GOLDEN TASTE </h1>
 <p class="tagline">delicious food</p>
-
 <div class="menu">
 {% for item in items %}
   <div class="card">
